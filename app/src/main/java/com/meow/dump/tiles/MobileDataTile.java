@@ -31,7 +31,6 @@ public class MobileDataTile extends TileService {
     }
     
     @TargetApi(Build.VERSION_CODES.Q)
-    @Override
     public void onLongClick() {
         Intent intent = new Intent(Settings.ACTION_NETWORK_OPERATOR_SETTINGS);
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);

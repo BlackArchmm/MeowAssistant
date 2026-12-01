@@ -30,7 +30,6 @@ public class DnsTile extends TileService {
     
     
     @TargetApi(Build.VERSION_CODES.Q)
-    @Override
     public void onLongClick() {
         Intent intent = new Intent("android.settings.PRIVATE_DNS_SETTINGS");
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
