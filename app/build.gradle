@@ -1,8 +1,8 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 33
-    buildToolsVersion "33.0.0"
+    namespace "com.meow.dump"
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.meow.dump"
@@ -32,7 +32,12 @@ android {
         }
     }
 
-    lintOptions {
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
         checkReleaseBuilds false
         abortOnError false
     }
